@@ -12,13 +12,13 @@ npx skills add edxeth/design-principles-skill
 
 ## Use it
 
-Ask your agent:
+Try one of these prompts:
 
-> We keep debating partial imports. Draft a rule we can use next time.
+- "Every new feature in our notes app seems to add another button. Help me decide what deserves a spot on the writing screen. Show me one feature you'd leave out."
+- "We keep debating when to ask shoppers to create an account. Draft a rule that puts checkout first. When would you make an exception?"
+- "I keep telling you to go ahead on small changes and check with me on bigger ones. Look at my past decisions and draft a rule for when to ask."
 
-One possible rule: "Stop the import if a missing row affects a balance. For a preview, show the valid rows and list the errors."
-
-The agent checks the rule against past decisions and asks for your approval before it records the rule.
+The agent checks the proposed rule against past decisions and asks for your approval before recording it.
 
 ## Related skills
 
